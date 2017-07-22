@@ -4,8 +4,8 @@ This guide will help you get up and running with the Bioformats Image Toolbox.
 
 Contents:
 
-  * [Installing the toolbox](user-guide/installing.md)
-  * [Initializing the BioformatsImage object and getting image properties](user-guide/gettingstarted.md)
-  * [Getting the image from a single plane](user-guide/gettingimages.md);
-  * [Reading partial images (ROIs and tiles)](user-guide/gettingROIs.md);
-  * [Reading an image with multi-XY locations](user-guide/getMultiXY.md);
+  * [Installing the toolbox](User Guide/Installing the toolbox)
+  * [Initializing the BioformatsImage object and getting image properties](User Guide/Getting Started)
+  * [Getting the image from a single plane](User Guide/Getting images);
+  * [Reading partial images (ROIs and tiles)](User Guide/Getting ROIs);
+  * [Reading an image with multi-XY locations](User Guide/Reading multiXY images);
