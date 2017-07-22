@@ -9,7 +9,7 @@ In microscope images, the images are saved as "planes". Each plane has the follo
   * Timepoints
   * Series (mostly for multi-point images)
   
-![Structure of an ND2 file](ND2Structure.png)
+![Structure of an ND2 file](img/ND2Structure.png)
 
 ## Getting an image plane
 
