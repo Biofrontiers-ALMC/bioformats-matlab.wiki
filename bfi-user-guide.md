@@ -2,17 +2,10 @@
 
 This guide will help you get up and running with the Bioformats Image Toolbox.
 
-## Installation
+Contents:
 
-Visit the [downloads page](bfi-downloads) to download the latest version of the toolbox.
-
-To install the toolbox:
-  * Copy the downloaded MATLAB Toolbox file (has extension ``.mltbx``) to a folder of your choice.
-  * Navigate to the folder in MATLAB
-  * Double-click the ``.mltbx`` file. Click the install button in the pop-up window.
-
-To verify the installation:
-
-
-
-
+  * [Installing the toolbox](user-guide/installing.md)
+  * [Initializing the BioformatsImage object and getting image properties](user-guide/gettingstarted.md)
+  * [Getting the image from a single plane](user-guide/gettingimages.md);
+  * [Reading partial images (ROIs and tiles)](user-guide/gettingROIs.md);
+  * [Reading an image with multi-XY locations](user-guide/getMultiXY.md);
