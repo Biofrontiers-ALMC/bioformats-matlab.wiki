@@ -10,7 +10,7 @@ If you are getting a message saying `java.lang.OutOfMemoryError: Java heap space
 
 To do this, click on Preferences on the Home tab. Under MATLAB --> General --> Java Heap Memory, increase the Java Heap Size to a larger value.
 
-![Increasing the Java Heap Space](javaheapspace.png)
+![Increasing the Java Heap Space](img/javaheapspace.png)
 
 ## Loading the image in tiles
 
