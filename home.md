@@ -12,8 +12,8 @@ Open the downloaded .mltbx file in MATLAB and click Install. For more details, i
 
 ## Documentation
 
-  * [User Guide](bfi-user-guide)
-  * [Developers' Guide](bfi-dev-guide)
+  * [User Guide](user guide/contents)
+  * [Developers' Guide](developers manual/contents)
 
 ## Recent Changes
 
