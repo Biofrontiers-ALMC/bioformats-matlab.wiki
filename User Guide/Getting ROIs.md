@@ -1,1 +1,0 @@
-# Getting partial images
