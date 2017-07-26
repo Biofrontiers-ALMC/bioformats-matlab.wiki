@@ -6,5 +6,5 @@ Contents:
 
   * [Installing the toolbox](User Guide/Installing the toolbox)
   * [Using the toolbox](User Guide/Using the toolbox)
-  * [Working with large files](User Guide/Working with large files);
-  * [Reading an image with multi-XY locations](User Guide/Reading multiXY images);
+  * [Working with large files](User Guide/Working with large files)
+  * [Reading an image with multi-XY locations](User Guide/Reading multiXY images)
