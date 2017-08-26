@@ -44,3 +44,5 @@ for ii = 1:6
 end
 
 ```
+
+Note: This is similar to [getting an ROI](User-Guide/Using-the-Toolbox#getting-an-roi), but is packaged with a function that calculates the tile coordinates automatically.
