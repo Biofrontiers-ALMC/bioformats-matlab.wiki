@@ -8,7 +8,7 @@ Latest version: [0.9.2](https://drive.google.com/uc?id=0B4Zpfm0CPFgWYkhRMTktZmFj
 
 ### Installation
 
-Open the downloaded .mltbx file in MATLAB and click Install. For more details, including how to verify your installation, please see the [User Guide](bfi-user-guide)
+Open the downloaded .mltbx file in MATLAB and click Install. For more details, including how to verify your installation, please see the [User Guide](user guide/contents)
 
 ## Documentation
 
