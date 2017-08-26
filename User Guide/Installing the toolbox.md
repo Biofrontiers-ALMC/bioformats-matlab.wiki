@@ -37,12 +37,7 @@ Visit the [downloads page](downloads) to download the latest version of the tool
 	
 ![Loading an example](img/LoadExample.gif)
 
-For more information on using the toolbox, see [Getting Images](user-guide/gettingimages).
-
-
-
-
-
+For more information on using the toolbox, see [Getting Images](user-guide/Using-the-toolbox#getting-images).
 
 
 
