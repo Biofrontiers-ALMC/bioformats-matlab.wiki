@@ -4,9 +4,9 @@ This project aims to produce a more user-friendly version of the OME Bio-Formats
 
 ## Download the latest version
 
-Latest version: [1.0.0](https://drive.google.com/open?id=0B4Zpfm0CPFgWNlZ3ajlYVm1YMW8)
+**Latest version:** [1.0.0](https://drive.google.com/open?id=0B4Zpfm0CPFgWNlZ3ajlYVm1YMW8)
 
-Older versions:
+*Older versions:*
 [0.9.2](https://drive.google.com/uc?id=0B4Zpfm0CPFgWYkhRMTktZmFjUjg&export=download)
 
 ### Installation
