@@ -1,5 +1,7 @@
 # Installing the Bioformats Image Toolbox
 
+[[_TOC_]]
+
 ## Downloading the toolbox
 
 Visit the [downloads page](downloads) to download the latest version of the toolbox.
@@ -53,4 +55,4 @@ To properly uninstall the toolbox, you will need to close MATLAB and manually de
 
 5. Once uninstallation is complete, close MATLAB.
 
-6. Go to the Explorer window you opened in Step 3. Delete the ``Bioformats Image Toolbox`` folder. 
+6. Go to the Explorer window you opened in Step 3. Delete the ``Bioformats Image Toolbox`` folder.

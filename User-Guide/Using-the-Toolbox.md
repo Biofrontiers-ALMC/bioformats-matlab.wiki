@@ -1,5 +1,7 @@
 # Using the Toolbox
 
+[[_TOC_]]
+
 The Bioformats Image Toolbox is implemented using MATLAB's [object-oriented programming (OOP) framework](https://www.mathworks.com/help/matlab/object-oriented-programming.html). This framework makes it easier to implement functionality, but requires a slightly different syntax when using the code.
 
 The following definitions could be useful:
@@ -21,7 +23,7 @@ To actually read a file, you have to specify the filename. You can do this by ei
 ```matlab
 
 imgObj = BioformatsImage('example.nd2');
-  
+
 ```
 
 Note: `example.nd2` is a file that is included in the Bioformats Image Toolbox.
@@ -34,7 +36,7 @@ To get the object properties, you can display the variable by calling it in the 
 
 >> imgObj
 
-imgObj = 
+imgObj =
 
   BioformatsImage with properties:
 
@@ -49,7 +51,7 @@ imgObj =
     channelNames: {'GFP'}
           pxSize: [1.8405 1.8405]
          pxUnits: 'µm'
-		 
+
 ```
 
 Notes:
@@ -75,7 +77,7 @@ In microscope images, the images are saved as "planes". Each plane is specified 
   * Timepoints
   * Series (mostly for multi-point images)
 
-These are also known as ZCT or ZCTS coordinates.  
+These are also known as ZCT or ZCTS coordinates.
 
 ### Getting an image plane
 
