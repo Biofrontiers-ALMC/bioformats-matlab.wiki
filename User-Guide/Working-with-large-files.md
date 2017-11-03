@@ -38,9 +38,9 @@ bfObj = BioformatsImage('example.nd2');
 for ii = 1:6
 
 	imgData = bfObj.getTile([1,1,1], [3, 2], ii)
-	
+
 	%Do something with the image
-	
+
 end
 
 ```

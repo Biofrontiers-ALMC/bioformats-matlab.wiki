@@ -4,26 +4,29 @@ This project aims to produce a more user-friendly version of the OME Bio-Formats
 
 ## Download the latest version
 
-**Latest version:** [1.0.0](https://drive.google.com/open?id=0B4Zpfm0CPFgWNlZ3ajlYVm1YMW8)
-
-*Older versions:*
-[0.9.2](https://drive.google.com/uc?id=0B4Zpfm0CPFgWYkhRMTktZmFjUjg&export=download)
+**Latest version:** [1.0.1](https://drive.google.com/open?id=1qvetyGTGfWKVqsPVt7pz5D6X7pS2DtSs)
 
 ### Installation
 
-Open the downloaded .mltbx file in MATLAB and click Install. For more details, including how to verify your installation, please see the [User Guide](user guide/contents)
+**If you have an existing version of the toolbox, you will need to do a complete uninstallataion before updating. Please see [this page](user-guide/installing-the-toolbox#Uninstalling-the-toolbox) for details**
+
+Open the downloaded .mltbx file in MATLAB and click Install. For more details, including how to verify your installation, please see the [User Guide](user-guide/contents)
 
 ## Documentation
 
-  * [User Guide](user guide/contents)
+  * [User Guide](user-guide/contents)
   * [Developers' Guide](developers manual/contents)
 
 ## Recent Changes
 
-Version 1.0.0
+Version 1.0.1 [Download](https://drive.google.com/open?id=1qvetyGTGfWKVqsPVt7pz5D6X7pS2DtSs)
+* Fixed issue with getting timestamps (was returning incorrect index)
+* Updated version of Bioformats library to 5.7.1 (fixes issue 328)
+
+Version 1.0.0 [Download](https://drive.google.com/open?id=0B4Zpfm0CPFgWNlZ3ajlYVm1YMW8)
 * Changed plane coordinate syntax (e.g. for `getPlane`) to (iZ, iC, iT).
 
-Version 0.9.2
+Version 0.9.2 [Download](https://drive.google.com/uc?id=0B4Zpfm0CPFgWYkhRMTktZmFjUjg&export=download)
 * Fixed an issue where the image file is not unlocked after deleting the BioformatsImage object.
 
 Version 0.9.1
