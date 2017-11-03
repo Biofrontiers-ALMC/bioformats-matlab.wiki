@@ -4,7 +4,7 @@
 
 ## Downloading the toolbox
 
-Visit the [downloads page](downloads) to download the latest version of the toolbox.
+**Latest version:** [1.0.1](https://drive.google.com/open?id=1qvetyGTGfWKVqsPVt7pz5D6X7pS2DtSs)
 
 ## Installing the toolbox
 
