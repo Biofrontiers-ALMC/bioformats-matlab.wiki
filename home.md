@@ -8,7 +8,7 @@ This project aims to produce a more user-friendly version of the OME Bio-Formats
 
 ### Installation
 
-**If you have an existing version of the toolbox, you will need to do a complete uninstallataion before updating. Please see [this page](user-guide/installing-the-toolbox#Uninstalling-the-toolbox) for details**
+**If you have an existing version of the toolbox, you will need to do a complete uninstallataion before updating. Please see [this page](user-guide/installing-the-toolbox#uninstalling-the-toolbox) for details**
 
 Open the downloaded .mltbx file in MATLAB and click Install. For more details, including how to verify your installation, please see the [User Guide](user-guide/contents)
 
