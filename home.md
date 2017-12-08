@@ -4,7 +4,7 @@ This project aims to produce a more user-friendly version of the OME Bio-Formats
 
 ## Download the latest version
 
-**Latest version:** [1.0.2](https://drive.google.com/open?id=1HBp_tgKkaeQL6zWeyErjUMSHjsSMP5Xf)
+**Latest version:** [1.0.3](https://drive.google.com/file/d/1r0ERp-w1JiUPXXaFxPjhcY3Af9JIPndU/view?usp=sharing)
 
 ### Installation
 
@@ -18,6 +18,9 @@ Open the downloaded .mltbx file in MATLAB and click Install. For more details, i
   * [Developers' Guide](developers manual/contents)
 
 ## Recent Changes
+
+Version 1.0.3 [Download](9)https://drive.google.com/file/d/1r0ERp-w1JiUPXXaFxPjhcY3Af9JIPndU)
+* Fixed issue where timestamp units were not assigned when getting timestamps from a file with missing time information. Now the timestamp units will return an empty string. This should help code compatibility.
 
 Version 1.0.2 [Download](https://drive.google.com/open?id=1HBp_tgKkaeQL6zWeyErjUMSHjsSMP5Xf)
 * Added handling when timestamp information is not present in ND2 metadata
