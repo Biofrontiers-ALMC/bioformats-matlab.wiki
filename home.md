@@ -19,7 +19,7 @@ Open the downloaded .mltbx file in MATLAB and click Install. For more details, i
 
 ## Recent Changes
 
-Version 1.0.3 [Download](9)https://drive.google.com/file/d/1r0ERp-w1JiUPXXaFxPjhcY3Af9JIPndU)
+Version 1.0.3 [Download](https://drive.google.com/file/d/1r0ERp-w1JiUPXXaFxPjhcY3Af9JIPndU)
 * Fixed issue where timestamp units were not assigned when getting timestamps from a file with missing time information. Now the timestamp units will return an empty string. This should help code compatibility.
 
 Version 1.0.2 [Download](https://drive.google.com/open?id=1HBp_tgKkaeQL6zWeyErjUMSHjsSMP5Xf)
