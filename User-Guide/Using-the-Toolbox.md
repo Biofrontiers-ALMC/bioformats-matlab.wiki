@@ -54,41 +54,78 @@ imgObj =
 
 ## Reading images
 
-### Image dimensions
+### Ordering of the Image Planes
 
-In microscope images, the images are saved as "planes". Each plane is specified by the following properties:
+Microscope files typically consist of multiple images, which are called "planes". Each image plane is specified by the following properties:
 
-  * Z-plane (along the focal axis)
-  * Channels
-  * Timepoints
-  * Series (mostly for multi-point images)
+  + Z-distance (along the focal axis)
+  + Channel
+  + Timepoint
+  + Series (mostly for multi-point images)
 
-These are also known as ZCT or ZCTS coordinates.
+This toolbox follows the **ZCTS** ordering convention.
 
 ### Getting an image plane
 
-To get an image plane, use the function `getPlane` on the BioformatsImage object:
+To get an image plane, use the `getPlane` method:
 
-``` matlab
+```matlab
+I = getPlane(bfObj, Z, C, T);
+```
 
-%Initialize a BioformatsImage object
-bfObj = BioformatsImage('example.nd2');
+where `I` is the output image, `bfObj` is the BioformatsImage object, and `Z`, `C`, and `T` are the Z-distance, channel and timepoint of the image plane you want.
 
+**Examples:**
+
+```matlab
 %Get the image plane Z=1, C=1, T=1
-imgData = bfObj.getPlane(1, 1, 1);
+I = getPlane(bfObj, 1, 1, 1);
 
 %Get the image plane Z=9, C=1, T=1
-imgData = bfObj.getPlane(9, 1, 1);
-
+I = getPlane(bfObj, 9, 1, 1);
 ```
-When [getting an image plane](User Guide/Getting images), you can specify the channel using either its name or its index. The order of the chnanels in the `channelNames` property is its index. For example, if `channelNames = {'GFP','YFP','CFP'}`, then the index of `CFP` would be 3.
+
+When specifying the channel, you can use either its name or its index. The order of the chnanels in the `channelNames` property is its index. For example, if `channelNames = {'GFP','YFP','CFP'}`, then the index of `CFP` would be 3.
+
+**Example:**
+```matlab
+>> imgObj.channelNames
+
+ans =
+
+    {'GFP'}
+
+>> %Get the image plane Z=1, C=GFP, T=1
+>> I = getPlane(bfObj, 1, 'GFP', 1);
+```
+
+### Getting a partial image
+
+If the image is large, it may be necessary (or faster) to read in a portion of the image at a time. You can specify an image region to get by specifying an 'ROI' parameter:
+
+```matlab
+I = getPlane(bfObj, Z, C, T, 'ROI', [top left width height]);
+```
+
+where ``[top left width height]`` is a 1x4 vector specifying the region-of-interest.
+
+Example:
+
+```matlab
+%Get an ROI starting from the top left of the image, with a width and height of 100
+imgData = getPlane(bfObj, 1, 1, 1, 'ROI',[1, 1, 100, 100]);
+
+%Get an ROI starting from the coordinate x = 10, y = 20, with a width of 100 and a height of 200
+imgData = getPlane(bfObj, 1, 1, 1, 'ROI',[20, 10, 100, 200]);
+``
+
+## Image metadata
 
 ### Getting the timestamp
 
 To get the timestamp of the current plane, provide additional output arguments:
 
 ```matlab
-
 %Get the image data, the timestamp, and the time units of the plane Z=9, C=1, T=1
 [imgData, timestamp, tsUnits] = bfObj.getPlane(9, 1, 1);
 
@@ -105,19 +142,3 @@ tsUnits =
 s
 
 ```
-
-### Getting an ROI
-
-You can specify an image region to get by specifying an 'ROI' parameter. The argument for this parameter should be a 1x4 vector specifying the [top left width height] of the sub-image.
-
-Example:
-
-```matlab
-
-%Get an ROI starting from the top left of the image, with a width and height of 100
-imgData = bfObj.getPlane(9, 1, 1, 'ROI',[1, 1, 100, 100]);
-
-%Get an ROI starting from the coordinate x = 10, y = 20, with a width of 100 and a height of 200
-imgData = bfObj.getPlane(9, 1, 1, 'ROI',[20, 10, 100, 200]);
-
-``
