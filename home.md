@@ -1,21 +1,26 @@
 # Bioformats Image MATLAB Toolbox
 
-This project aims to produce a more user-friendly version of the OME Bio-Formats Toolbox. To achieve this, the Bio-Formats toolbox is implemented as an [object](https://www.mathworks.com/discovery/object-oriented-programming.html) in MATLAB.
+This projects re-implements the [Bio-Formats Image Package](https://www.openmicroscopy.org/bio-formats/downloads/) as a MATLAB Toolbox. Use this Toolbox to read microscope files (such as Nikon .ND2) into MATLAB.
 
-## Download the latest version
+## Documentation
 
-**Latest version:** [1.0.3](https://drive.google.com/file/d/1r0ERp-w1JiUPXXaFxPjhcY3Af9JIPndU/view?usp=sharing)
+  + [User Guide](user-guide/contents)
+
+## Downloads and installation
+
+The latest version is v1.0.4 [[Download .mltbx]](https://drive.google.com/uc?export=download&id=1EChN-YwCGA8ue4k2RCKKJNGkBRjJFvl2).
+
+Other versions can be downloaded via Google Drive [here](https://drive.google.com/drive/u/0/folders/1UBVHdI_D0a51usAEsIbnlYCVCV7KimTX).
 
 ### Installation
 
 **If you have an existing version of the toolbox, you will need to do a complete uninstallataion before updating. Please see [this page](user-guide/installing-the-toolbox#uninstalling-the-toolbox) for details**
 
-Open the downloaded .mltbx file in MATLAB and click Install. For more details, including how to verify your installation, please see the [User Guide](user-guide/contents)
+1. Download the toolbox from the link listed above.
+2. Open the downloaded .mltbx file in MATLAB.
+3. Click **Install**. 
 
-## Documentation
-
-  * [User Guide](user-guide/contents)
-  * [Developers' Guide](developers manual/contents)
+For more details, including how to verify your installation, please see the [User Guide](user-guide/Installing-the-toolbox)
 
 ## Recent Changes
 
