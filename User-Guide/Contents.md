@@ -2,9 +2,13 @@
 
 This guide will help you get up and running with the Bioformats Image Toolbox.
 
-Contents:
+## Basic usage
 
   * [Installing the toolbox](user-guide/Installing-the-toolbox)
   * [Using the toolbox](user-guide/Using-the-toolbox)
-  * [Working with large files](user-guide/Working-with-large-files)
+  * [Troubleshooting: Out of memory](user-guide/Troubleshooting-Out-of-memory)
+
+## Special use cases
+
+  * [Loading large images as tiles](user-guide/Loading-large-images-as-tiles)
   * [Reading an image with multi-XY locations](user-guide/Reading-multiXY-images)
