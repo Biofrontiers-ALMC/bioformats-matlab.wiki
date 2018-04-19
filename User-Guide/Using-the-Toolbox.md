@@ -4,31 +4,15 @@
 
 [[_TOC_]]
 
-The Bioformats Image Toolbox is implemented using MATLAB's [object-oriented programming (OOP) framework](https://www.mathworks.com/help/matlab/object-oriented-programming.html). This framework makes it easier to implement functionality, but requires a slightly different syntax when using the code.
-
-The following definitions could be useful:
-* 'class' refers to the actual toolbox code or m-file. Serves as the template for an object.
-* 'object' refers to an instance (or a specific realization) of a class. Think of this as a "thing" that you interact with.
 
 ## Initializing a BioformatsImage object
 
-To create a new BioformatsImage object, assign it to a variable:
+To read an image, create a new BioformatsImage object with the filename as an argument:
 
 ```matlab
-
-imgObj = BioformatsImage;
-
-```
-
-To actually read a file, you have to specify the filename. You can do this by either setting the filename property (will be shown below), or by initializing the object with the filename as an argument:
-
-```matlab
-
 imgObj = BioformatsImage('example.nd2');
-
 ```
 
-<<<<<<< HEAD
 Note: `example.nd2` is a file that is included in the Bioformats Image Toolbox.
 
 ## Image information
