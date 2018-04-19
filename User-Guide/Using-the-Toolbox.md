@@ -19,15 +19,11 @@ If the file is not on the MATLAB path or in the current directory, specify the f
 imgObj = BioformatsImage('C:\Users\Documents\example.nd2');
 ```
 
-
-
-
 ## Image information
 
-To get the object properties, you can display the variable by calling it in the Command Window:
+Information about the image is available in the object properties:
 
 ```matlab
-
 >> imgObj
 
 imgObj =
