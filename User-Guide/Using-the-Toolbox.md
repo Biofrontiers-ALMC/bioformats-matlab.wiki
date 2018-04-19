@@ -173,3 +173,5 @@ To get the timestamp of the whole image at once, use the ``getTimestamps`` metho
 >> %Get timestamps for images at z = 1 and channel = 1
 >> [ts, tsUnits] = getTimestamps(bfObj, 1, 1)
 ```
+
+[[Back to User Guide Contents]](user-guide/contents)
