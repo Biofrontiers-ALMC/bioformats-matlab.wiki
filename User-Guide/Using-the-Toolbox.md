@@ -13,7 +13,14 @@ To read an image, create a new BioformatsImage object with the filename as an ar
 imgObj = BioformatsImage('example.nd2');
 ```
 
-Note: `example.nd2` is a file that is included in the Bioformats Image Toolbox.
+If the file is not on the MATLAB path or in the current directory, specify the full filename:
+
+```matlab
+imgObj = BioformatsImage('C:\Users\Documents\example.nd2');
+```
+
+
+
 
 ## Image information
 
