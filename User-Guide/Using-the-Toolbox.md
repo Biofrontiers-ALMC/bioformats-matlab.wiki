@@ -29,10 +29,7 @@ imgObj = BioformatsImage('example.nd2');
 <<<<<<< HEAD
 Note: `example.nd2` is a file that is included in the Bioformats Image Toolbox.
 
-## Object properties
-=======
-## Image information (height, width, number of planes etc)
->>>>>>> 7ead626... WIP: Updating using the toolbox
+## Image information
 
 To get the object properties, you can display the variable by calling it in the Command Window:
 
