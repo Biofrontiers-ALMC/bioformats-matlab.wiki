@@ -1,5 +1,7 @@
 # Using the Toolbox
 
+**Table of contents**
+
 [[_TOC_]]
 
 The Bioformats Image Toolbox is implemented using MATLAB's [object-oriented programming (OOP) framework](https://www.mathworks.com/help/matlab/object-oriented-programming.html). This framework makes it easier to implement functionality, but requires a slightly different syntax when using the code.
