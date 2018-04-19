@@ -44,21 +44,17 @@ imgObj =
 
 ```
 
-Notes:
+**Image properties**
 
-* `sizeZ` refers to the number of z-planes in the image
-* `sizeC` refers to the number of channels
-* `sizeT` refers to the number of timepoints or frames
-* `seriesCount` refers to the number of series present in the image. The number of series will depend on how you set up the Nikon Jobs while recording the image
-* `pxSize` is the size of the pixels (specified in the units shown by `pxUnits`) for the [x, y] dimensions
+  + `sizeZ` refers to the number of z-planes in the image
+  + `sizeC` refers to the number of channels
+  + `sizeT` refers to the number of timepoints or frames
+  + `seriesCount` refers to the number of series present in the image. The number of series will depend on how you set up the Nikon Jobs while recording the image
+  + `pxSize` is the size of the pixels (specified in the units shown by `pxUnits`) for the [x, y] dimensions
 
-When [getting an image plane](User Guide/Getting images), you can specify the channel using either its name or its index. The order of the chnanels in the `channelNames` property is its index. For example, if `channelNames = {'GFP','YFP','CFP'}`, then the index of `CFP` would be 3.
-
-## Getting images
+## Reading images
 
 ### Image dimensions
-
-<img src="img/ND2Structure.png" width="70%" alt="Structure of an ND2 file")
 
 In microscope images, the images are saved as "planes". Each plane is specified by the following properties:
 
@@ -85,6 +81,7 @@ imgData = bfObj.getPlane(1, 1, 1);
 imgData = bfObj.getPlane(9, 1, 1);
 
 ```
+When [getting an image plane](User Guide/Getting images), you can specify the channel using either its name or its index. The order of the chnanels in the `channelNames` property is its index. For example, if `channelNames = {'GFP','YFP','CFP'}`, then the index of `CFP` would be 3.
 
 ### Getting the timestamp
 
