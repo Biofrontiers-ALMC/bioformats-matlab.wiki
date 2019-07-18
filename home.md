@@ -4,7 +4,7 @@ This projects re-implements the [Bio-Formats Image Package](https://www.openmicr
 
 ## Documentation
 
-  + [List of methods](methods
+  + [List of methods](methods)
 
 ## Downloads and installation
 
