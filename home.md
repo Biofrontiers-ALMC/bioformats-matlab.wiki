@@ -4,13 +4,11 @@ This projects re-implements the [Bio-Formats Image Package](https://www.openmicr
 
 ## Documentation
 
-  + [User Guide](user-guide/contents)
+  + [List of methods](methods.md)
 
 ## Downloads and installation
 
-The latest version is v1.0.4 [[Download .mltbx]](https://drive.google.com/uc?export=download&id=1EChN-YwCGA8ue4k2RCKKJNGkBRjJFvl2).
-
-Other versions can be downloaded via Google Drive [here](https://drive.google.com/drive/u/0/folders/1UBVHdI_D0a51usAEsIbnlYCVCV7KimTX).
+The latest version is v1.1.0 [Download](https://drive.google.com/uc?export=download&id=1nmvCpgZaNaa_CiKYI2qxIzDzOW8Iekll).
 
 ### Installation
 
@@ -23,6 +21,13 @@ Other versions can be downloaded via Google Drive [here](https://drive.google.co
 For more details, including how to verify your installation, please see the [User Guide](user-guide/Installing-the-toolbox)
 
 ## Recent Changes
+
+Note: Older versions of the toolbox can be downloaded via Google Drive [here](https://drive.google.com/drive/u/0/folders/1UBVHdI_D0a51usAEsIbnlYCVCV7KimTX).
+
+Version 1.1.0 [Download](https://drive.google.com/uc?export=download&id=1nmvCpgZaNaa_CiKYI2qxIzDzOW8Iekll)
+* Added function to get false color images
+* Updated the arguments of getTile to match the new plane specification
+* Updated help and examples
 
 Version 1.0.3 [Download](https://drive.google.com/file/d/1r0ERp-w1JiUPXXaFxPjhcY3Af9JIPndU)
 * Fixed issue where timestamp units were not assigned when getting timestamps from a file with missing time information. Now the timestamp units will return an empty string. This should help code compatibility.
