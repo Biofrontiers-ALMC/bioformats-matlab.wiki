@@ -1,50 +1,57 @@
-# Bioformats Image MATLAB Toolbox
+# Home
 
-This projects re-implements the [Bio-Formats Image Package](https://www.openmicroscopy.org/bio-formats/downloads/) as a MATLAB Toolbox. Use this Toolbox to read microscope files (such as Nikon .ND2) into MATLAB.
+Welcome to the Bioformats Image Toolbox wiki! 
 
-## Documentation
+The Bioformats Image Toolbox provides a way to read microscope files (such as
+Nikon's ND2 format) into MATLAB. The toolbox utilizes the [Bio-Formats Image
+Package](https://www.openmicroscopy.org/bio-formats/downloads/) Java library as
+a MATLAB class.
 
-  + [List of methods](methods)
+```matlab
+%Create a new BioformatsImage object
+bfr = BioformatsImage('path/to/file.nd2');
+
+%Get and display the image at (Z = 1, C = 'Cy5'1, T = 5)
+I = getPlane(bfr, 1, 'Cy5', 5);
+imshow(I, [])
+```
 
 ## Downloads and installation
 
 Please visit the [Releases page](https://biof-git.colorado.edu/biofrontiers-imaging/bioformats-image-toolbox/-/releases) to download the latest version.
 
-### Installation
+## Documentation
 
-**If you have an existing version of the toolbox, you will need to do a complete uninstallataion before updating. Please see [this page](user-guide/installing-the-toolbox#uninstalling-the-toolbox) for details**
+* [Getting started](user-guide/getting-started.md) - *Download, installation,
+  and basic tasks*
+* [Contents](user-guide/contents.md) - *List of all user documentation*
+* [Index](user-guide/index.md) - *List of all functions, classes, and terminology*
 
-1. Download the toolbox from the link listed above.
-2. Open the downloaded .mltbx file in MATLAB.
-3. Click **Install**. 
+## Bug report and Feature Requests
 
-For more details, including how to verify your installation, please see the [User Guide](user-guide/Installing-the-toolbox)
+Please submit bug report and other issues on the [Issues
+Board](https://biof-git.colorado.edu/biofrontiers-dev/leinwand-actin-migration/issues).
 
-## Recent Changes
+For bug reports, please provide enough details to reproduce the error, including
+details of external files used. If possible, please include a minimal example
+that produces the error and post that. Please also include the full error message at
+the end of the report.
 
-Note: Older versions of the toolbox can be downloaded via Google Drive [here](https://drive.google.com/drive/u/0/folders/1UBVHdI_D0a51usAEsIbnlYCVCV7KimTX).
+## Contributer Guide
 
-Version 1.1.0 [[Download](https://biof-git.colorado.edu/biofrontiers-imaging/bioformats-image-toolbox/uploads/15264a4131b576267eed7831f1b12590/Bioformats_Image_Toolbox__v1.1.0_.mltbx]
-* Added function to get false color images
-* Updated the arguments of getTile to match the new plane specification
-* Updated help and examples
+* [Developer's Guide](dev-guide.md)
 
-Version 1.0.3 [[Download](https://drive.google.com/file/d/1r0ERp-w1JiUPXXaFxPjhcY3Af9JIPndU)]
-* Fixed issue where timestamp units were not assigned when getting timestamps from a file with missing time information. Now the timestamp units will return an empty string. This should help code compatibility.
+## License and acknowledging the project
 
-Version 1.0.2 [[Download](https://drive.google.com/open?id=1HBp_tgKkaeQL6zWeyErjUMSHjsSMP5Xf)]
-* Added handling when timestamp information is not present in ND2 metadata
+We would appreciate an acknowledgement in your publications or presentations. An
+example acknowledgement statement is:
 
-Version 1.0.1 [[Download](https://drive.google.com/open?id=1qvetyGTGfWKVqsPVt7pz5D6X7pS2DtSs)]
-* Fixed issue with getting timestamps (was returning incorrect index)
-* Updated version of Bioformats library to 5.7.1 (fixes issue 328)
+> This project is developed by Dr. Jian Wei Tay of the BioFrontiers Advanced Light
+> Microscopy Core at the University of Colorado Boulder.
 
-Version 1.0.0 [[Download](https://drive.google.com/open?id=0B4Zpfm0CPFgWNlZ3ajlYVm1YMW8)]
-* Changed plane coordinate syntax (e.g. for `getPlane`) to (iZ, iC, iT).
+We also ask that you send us an email at biof-imaging@colorado.edu so we can
+keep track of usage stats. This helps us in reporting and securing funding for
+the facility.
 
-Version 0.9.2 [Download](https://drive.google.com/uc?id=0B4Zpfm0CPFgWYkhRMTktZmFjUjg&export=download)
-* Fixed an issue where the image file is not unlocked after deleting the BioformatsImage object.
-
-Version 0.9.1
-* Finalized the interface: getPlane syntax now requires (Z,C,T coordinates)
-* Removed the image stack commands (unnecessary because users can write a quick for loop to get the stack they need)
+This project is provided under the xxx License. Note: Since this project uses
+mainly MATLAB code, be aware that MathWorks requires this.

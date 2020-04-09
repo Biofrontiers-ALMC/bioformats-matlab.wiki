@@ -1,10 +1,10 @@
-# Bioformats Image Toolbox User Guide
+# Bioformats Image Toolbox User Guide Contents
 
 This guide will help you get up and running with the Bioformats Image Toolbox.
 
 ## Basic usage
 
-  * [Installing the toolbox](user-guide/Installing-the-toolbox)
+  * [Installation](user-guide/getting-started#installation)
   * [Using the toolbox](user-guide/Using-the-toolbox)
   * [Troubleshooting: Out of memory](user-guide/Troubleshooting-Out-of-memory)
 
