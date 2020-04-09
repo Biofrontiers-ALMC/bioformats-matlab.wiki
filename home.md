@@ -8,7 +8,7 @@ This projects re-implements the [Bio-Formats Image Package](https://www.openmicr
 
 ## Downloads and installation
 
-The latest version is v1.1.0 [[Download](https://drive.google.com/uc?export=download&id=1nmvCpgZaNaa_CiKYI2qxIzDzOW8Iekll)].
+Please visit the [Releases page](https://biof-git.colorado.edu/biofrontiers-imaging/bioformats-image-toolbox/-/releases) to download the latest version.
 
 ### Installation
 
@@ -24,7 +24,7 @@ For more details, including how to verify your installation, please see the [Use
 
 Note: Older versions of the toolbox can be downloaded via Google Drive [here](https://drive.google.com/drive/u/0/folders/1UBVHdI_D0a51usAEsIbnlYCVCV7KimTX).
 
-Version 1.1.0 [[Download](https://drive.google.com/uc?export=download&id=1nmvCpgZaNaa_CiKYI2qxIzDzOW8Iekll)]
+Version 1.1.0 [[Download](https://biof-git.colorado.edu/biofrontiers-imaging/bioformats-image-toolbox/uploads/15264a4131b576267eed7831f1b12590/Bioformats_Image_Toolbox__v1.1.0_.mltbx]
 * Added function to get false color images
 * Updated the arguments of getTile to match the new plane specification
 * Updated help and examples
