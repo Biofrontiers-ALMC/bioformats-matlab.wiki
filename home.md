@@ -22,10 +22,10 @@ Please visit the [Releases page](https://biof-git.colorado.edu/biofrontiers-imag
 
 ## Documentation
 
-* [Getting started](user-guide/getting-started.md) - *Download, installation,
+* [Getting started](user-guide/getting-started) - *Download, installation,
   and basic tasks*
-* [Contents](user-guide/contents.md) - *List of all user documentation*
-* [Index](user-guide/index.md) - *List of all functions, classes, and terminology*
+* [Contents](user-guide/contents) - *List of all user documentation*
+* [Index](user-guide/index) - *List of all functions, classes, and terminology*
 
 ## Bug report and Feature Requests
 
@@ -39,7 +39,7 @@ the end of the report.
 
 ## Contributer Guide
 
-* [Developer's Guide](dev-guide.md)
+* [Developer's Guide](dev-guide)
 
 ## License and acknowledging the project
 
