@@ -98,7 +98,7 @@ imshow(I, [])
 
 ## Next steps
 
-* Browse [the documentation](user-guide/contents) to learn more about what the toolbox can do.
+* Browse [the documentation](contents) to learn more about what the toolbox can do.
 
 ## Help
 
