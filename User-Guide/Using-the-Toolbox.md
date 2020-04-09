@@ -174,4 +174,4 @@ To get the timestamp of the whole image at once, use the ``getTimestamps`` metho
 >> [ts, tsUnits] = getTimestamps(bfObj, 1, 1)
 ```
 
-[[Back to User Guide Contents]](user-guide/contents)
+[Back to User Guide](/contents)

@@ -4,16 +4,18 @@ If you are wanting to contribute to this project, please review this Guide. If
 you are wanting to use the toolbox, please consult the [user
 guide](user-guide/getting-started.md) instead.
 
+[_TOC_]
+
 ## Source code
 
 > The source code is managed using Git and hosted on biof-git
 >
-> `git clone git@ etc`
+> `git clone git@biof-git.colorado.edu:biofrontiers-imaging/bioformats-image-toolbox.git`
 
 ## Bug Reports and Feature Requests
 
 If you have encountered a problem with the toolbox or have an idea for new
-features, please submit a ticket to the Issue Tracker.
+features, please submit a ticket to the [Issue Tracker](https://biof-git.colorado.edu/biofrontiers-imaging/bioformats-image-toolbox/issues).
 
 For bug reports, please provide enough details to reproduce the error, including
 details of external files used. If possible, please include a minimal example
@@ -28,7 +30,8 @@ request](https://docs.gitlab.com/ee/user/project/merge_requests/getting_started.
 1. (Optional but recommended) Check for open issues or open a fresh issue for your feature idea or bug.
 2. Create a copy of the project by
    [forking](https://docs.gitlab.com/ee/user/project/repository/forking_workflow.html)
-   using the Gitlab interface on the project page.
+   using the Gitlab interface on the project page. Clone the project to your
+   computer.
 3. Checkout the development branch
 
    ```git
