@@ -53,5 +53,4 @@ We also ask that you send us an email at biof-imaging@colorado.edu so we can
 keep track of usage stats. This helps us in reporting and securing funding for
 the facility.
 
-This project is provided under the xxx License. Note: Since this project uses
-mainly MATLAB code, be aware that MathWorks requires this.
+This project is provided under the MIT License.

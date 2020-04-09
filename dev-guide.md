@@ -111,6 +111,44 @@ Example workflow for deprecating a function/property:
 * Warnings are issued in all following versions 1.x.x
 * Functionality and warnings are removed in the next major version release 2.0.0
 
+### Toolbox directory structure
+
+The toolbox is structured following the Best Practices outlined in this [Mathworks Blogs post](http://blogs.mathworks.com/developer/2017/01/13/matlab-toolbox-best-practices/).
+
+The main toolbox files are in `/tbx/bfimage`. Any supporting documentation (including MATLAB examples) are in `/tbx/docs/`.
+
+The `/local` folder is used to hold data that will not be synced to the repository (i.e. ND2 files for testing).
+
+## Building the toolbox
+
+1. Make sure that the `/tbx` folder and all its subfolders are added to the MATLAB path. The easiest way to do this is to run `addsandbox.m`.
+
+2. Load `BioformatsImage.prj` in MATLAB's Toolbox Packager tool.
+
+3. Check that the folders `bfimage` and `docs` are shown under 'Toolbox Files and Folders'.
+
+4. Under 'Install Actions', make sure that the following folders are present in the 'MATLAB Path' frame:
+
+        <Toolbox Folder>
+
+    If these folders are missing, check that the `/tbx` folder and its subfolders are added to the path, then click on 'Reset to the current MATLAB path'.
+
+5. Click on the 'Package' button on the toolbar.
+
+6. To test the package, remove the `/tbx` folder and all its subfolders by running `rmsandbox.m`. Then run the tests described in the section above.
+
+## Running tests
+
+To ensure compatibility, there are a number of tests that are included in the folder.
+
+To run these tests, use
+
+    runtests('testing')
+  
+This project also uses [tags](https://www.mathworks.com/help/matlab/matlab_prog/tag-unit-tests.html) to group tests into different categories. For more details, consult the Developer's Guide of the Wiki.
+
+> Please note: If you are intending to contribute code to the project, all tests have to be passed before the merge request can be approved.
+
 ### Creating a release
 
 Release procedures:
@@ -166,3 +204,7 @@ Release procedures:
     3. Upload the packaged toolbox (*.mltbx).
     4. Save changes. The new release should now appear under **Project
        Overview** > **Releases**.
+       
+## Attribution
+
+This project uses the [OME Bio-Formats Library](https://www.openmicroscopy.org/site/products/bio-formats).
