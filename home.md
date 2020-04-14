@@ -29,7 +29,7 @@ Please visit the [Releases page](https://biof-git.colorado.edu/biofrontiers-imag
 
 ## Bug report and Feature Requests
 
-Please submit bug report and other issues on the [Issues
+Please submit bug reports or ideas for new features on the [Issues
 Board](https://biof-git.colorado.edu/biofrontiers-dev/leinwand-actin-migration/issues).
 
 For bug reports, please provide enough details to reproduce the error, including
@@ -46,8 +46,9 @@ the end of the report.
 We would appreciate an acknowledgement in your publications or presentations. An
 example acknowledgement statement is:
 
-> This project is developed by Dr. Jian Wei Tay of the BioFrontiers Advanced Light
-> Microscopy Core at the University of Colorado Boulder.
+> This project uses the MATLAB Bioformats Image Toolbox developed by Dr. Jian
+> Wei Tay of the BioFrontiers Advanced Light Microscopy Core at the University
+> of Colorado Boulder.
 
 We also ask that you send us an email at biof-imaging@colorado.edu so we can
 keep track of usage stats. This helps us in reporting and securing funding for

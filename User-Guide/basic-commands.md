@@ -1,6 +1,6 @@
-# Using the Toolbox
+# Basic commands
 
-**Table of contents**
+This document lists some common commands for using the toolbox.
 
 [[_TOC_]]
 

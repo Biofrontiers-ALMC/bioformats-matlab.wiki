@@ -1,9 +1,9 @@
 # Getting Started
 
-This document will help you get up to speed on installing and running the
-toolbox.
+This document will help you get up to speed on installing and using the
+MATLAB Bioformats Image toolbox.
 
-[_TOC_]
+[[_TOC_]]
 
 ## Installation
 
@@ -50,13 +50,24 @@ In MATLAB, create a new BioformatsImage object:
 
 **Note:** The ``log4j`` warning is displayed the first time the toolbox is used in the session. You can ignore these warnings.
 
-If this is your first time running this object, the Bioformats toolbox will be
-downloaded from the Open Microscopy group. If you do not have internet access, you can download the bfmatlab package
-yourself
-[here](http://downloads.openmicroscopy.org/bio-formats/5.7.1/artifacts/bfmatlab.zip).
-Unzip the files and copy them into a subfolder named `bfmatlab` in the toolbox directory (see above for location
-of the Add-On directory). The subfolder should be in the same folder as BioformatsImage.m.
+If this is your first time running this object, the latest version of the
+Bioformats toolbox will be downloaded from the Open Microscopy group website.
 
+**Troubleshooting:**
+
+If for some reason the download fails, you can download the bfmatlab package
+yourself
+[here](http://downloads.openmicroscopy.org/bio-formats/latest/artifacts/bfmatlab.zip).
+
+1. Unzip the files. There should be a directory named `bfmatlab`
+2. Locate the MATLAB Add-On directory for your installation:
+   1. Open the Add-Ons manager by clicking on **Add-Ons** > **Manage Add-Ons**
+      in the Home tab
+   2. Locate the Bioformats Image toolbox. Click the "⋮" (vertical ellipsis)
+      icon to expand more options, then select *Open Folder*
+   3. Change the directory to the `BioformatsImage` subfolder
+3. Copy the unzipped `bfmatlab` directory into the subfolder (`bfmatlab/` should
+   be in the same folder as `BioformatsImage.m`).
 
 ### Inspecting image properties
 The object properties list important information about the file, such as the
@@ -85,19 +96,30 @@ bfr =
 
 ### Read and display a frame
 
-Image frames (or *planes*) are defined in order of **Z**-plane, **C**hannel,
-**T**imepoint or *ZCT-coordinates*. Since the demo image only has a single
-frame, we can read this in
+To read in an image, use the method `getPlane(bfr, iZ, iC, iT)`. The coordinates
+`iZ`, `iC`, and `iT` specify the **Z**-plane, **C**hannel, **T**imepoint or
+*ZCT-coordinates*. Since the demo image only has a single frame, we can read
+this in
 
 ```matlab
 I = getPlane(bfr, 1, 1, 1);
 imshow(I, [])
 ```
 
+Note that the channel can also be specified as a string containing the channel
+name:
+
+```matlab
+I = getPlane(bfr, 1, 'TRITC', 1);
+imshow(I, [])
+```
+
+You should get an image similar to this:
 ![Demo image](img/demo.png)
 
 ## Next steps
 
+* Check out some [common commands](user-guide/basic-commands)
 * Browse [the documentation](contents) to learn more about what the toolbox can do.
 
 ## Help

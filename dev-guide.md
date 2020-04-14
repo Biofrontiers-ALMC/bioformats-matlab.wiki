@@ -130,6 +130,7 @@ The `/local` folder is used to hold data that will not be synced to the reposito
 4. Under 'Install Actions', make sure that the following folders are present in the 'MATLAB Path' frame:
 
         <Toolbox Folder>
+        <Toolbox Folder>/BioformatsImage
 
     If these folders are missing, check that the `/tbx` folder and its subfolders are added to the path, then click on 'Reset to the current MATLAB path'.
 
