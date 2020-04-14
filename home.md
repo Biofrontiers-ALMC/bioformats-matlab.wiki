@@ -37,6 +37,17 @@ details of external files used. If possible, please include a minimal example
 that produces the error and post that. Please also include the full error message at
 the end of the report.
 
+**Known issues:**
+
+* 2020/04/13 - Working with ND2 files that have been cropped in Nikon Elements
+               can result in odd problems such as images appearing out of order
+               or timestamps being nonsensical.
+
+  Workaround: If you are using Windows or Linux, you can try using an
+              [alternative ND2 reader](https://gitlab.com/jwtay/nd2reader-matlab/-/wikis/user-guide)
+              that uses the official SDKs
+  
+
 ## Contributer Guide
 
 * [Developer's Guide](dev-guide)
