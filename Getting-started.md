@@ -3,7 +3,12 @@
 This document will help you get up to speed on installing and using the
 MATLAB Bioformats Image toolbox.
 
-[[_TOC_]]
+##### Table of Contents
+
+- [Installation](#installation)
+- [Basic Usage](#basic-usage)
+- [Help](#help)
+
 
 ## Installation
 
