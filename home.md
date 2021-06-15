@@ -23,10 +23,10 @@ Please visit the [Releases page](https://github.com/Biofrontiers-ALMC/bioformats
 
 ## Documentation
 
-* [Getting started](/user-guide/getting-started) - *Download, installation,
+* [Getting started](getting-started) - *Download, installation,
   and basic tasks*
-* [Contents](/user-guide/contents) - *List of all user documentation*
-* [Index](/user-guide/index) - *List of all functions, classes, and terminology*
+* [Contents](contents) - *List of all user documentation*
+* [Index](index) - *List of all functions, classes, and terminology*
 
 ## Bug report and Feature Requests
 
