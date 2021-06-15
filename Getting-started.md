@@ -12,11 +12,11 @@ MATLAB Bioformats Image toolbox.
 
 ## Installation
 
-1. Download the latest version of the toolbox from the [Releases page](https://biof-git.colorado.edu/biofrontiers-imaging/bioformats-image-toolbox/-/releases).
+1. Download the latest version of the toolbox from the [Releases page](https://github.com/Biofrontiers-ALMC/bioformats-matlab/releases).
 2. Open the toolbox files (*.mltbx). Your system should prompt you to open the
    files with MATLAB. Select **Install**.
-   
-   Alternatively, if MATLAB did not start automatically:
+
+If MATLAB did not start automatically:
    1. Launch MATLAB
    2. In MATLAB, navigate to the folder where the downloaded toolbox is saved
    3. Open the toolbox by double-clicking the file in the **Current Folder** panel
@@ -41,9 +41,7 @@ The default location of the Add-Ons directory is listed [here](https://www.mathw
 
 ## Basic Usage
 
-This section describes a simple use case of reading in a Nikon ND2 image. If you
-don't have a file available, you can download a demo image
-[here](/uploads/3640f353ab6471783a1a72156d6f4f3e/fActin_5pc.nd2). Move the
+This section describes a simple use case of reading in a Nikon ND2 image. Move the
 download file to the MATLAB folder, or change the working directory to the
 location of the downloaded image.
 
