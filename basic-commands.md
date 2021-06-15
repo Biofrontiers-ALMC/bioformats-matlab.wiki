@@ -1,8 +1,13 @@
-# Basic commands
-
 This document lists some common commands for using the toolbox.
 
-[[_TOC_]]
+##### Table of Contents
+
+- [Initializing a BioformatsImage object](#initializing-a-bioformatsimage-object)
+- [Retrieving image information](#image-information)
+- [Reading images](#reading-images)
+- [Retrieving image metadata](#image-metadata)
+  - [Timestamp of image](#getting-the-timestamp-for-a-single-plane)
+  - [Get all timestamps](#getting-the-timestamps-for-all-images)
 
 
 ## Initializing a BioformatsImage object
