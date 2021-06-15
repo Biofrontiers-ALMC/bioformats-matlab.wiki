@@ -4,8 +4,6 @@ If you are wanting to contribute to this project, please review this Guide. If
 you are wanting to use the toolbox, please consult the [user
 guide](user-guide/getting-started.md) instead.
 
-[_TOC_]
-
 ## Source code
 
 > The source code is managed using Git and hosted on biof-git
@@ -15,7 +13,7 @@ guide](user-guide/getting-started.md) instead.
 ## Bug Reports and Feature Requests
 
 If you have encountered a problem with the toolbox or have an idea for new
-features, please submit a ticket to the [Issue Tracker](https://biof-git.colorado.edu/biofrontiers-imaging/bioformats-image-toolbox/issues).
+features, please submit a ticket to the [Issue Tracker](https://github.com/Biofrontiers-ALMC/bioformats-matlab/issues).
 
 For bug reports, please provide enough details to reproduce the error, including
 details of external files used. If possible, please include a minimal example
@@ -24,12 +22,12 @@ the end of the report.
 
 ## Contributing to the project
 
-The recommended way to contribute code to the project is by submitting a [merge
-request](https://docs.gitlab.com/ee/user/project/merge_requests/getting_started.html).
+The recommended way to contribute code to the project is by [creating a pull
+request](https://docs.github.com/en/github/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request).
 
 1. (Optional but recommended) Check for open issues or open a fresh issue for your feature idea or bug.
 2. Create a copy of the project by
-   [forking](https://docs.gitlab.com/ee/user/project/repository/forking_workflow.html)
+   [forking](https://docs.github.com/en/github/collaborating-with-pull-requests/working-with-forks/about-forks)
    using the Gitlab interface on the project page. Clone the project to your
    computer.
 3. Checkout the development branch
