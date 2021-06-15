@@ -3,9 +3,10 @@
 Welcome to the Bioformats Image Toolbox wiki! 
 
 The Bioformats Image Toolbox provides a way to read microscope files (such as
-Nikon's ND2 format) into MATLAB. The toolbox utilizes the [Bio-Formats Image
-Package](https://www.openmicroscopy.org/bio-formats/downloads/) Java library as
-a MATLAB class.
+Nikon's ND2 format) into MATLAB. The toolbox  implements a MATLAB class around the Open Microscopy Environment group's [Bio-Formats Image
+Package](https://www.openmicroscopy.org/bio-formats/downloads/) Java library.
+
+## Example usage
 
 ```matlab
 %Create a new BioformatsImage object
@@ -18,14 +19,14 @@ imshow(I, [])
 
 ## Downloads and installation
 
-Please visit the [Releases page](https://biof-git.colorado.edu/biofrontiers-imaging/bioformats-image-toolbox/-/releases) to download the latest version.
+Please visit the [Releases page](https://github.com/Biofrontiers-ALMC/bioformats-matlab/releases) to download the latest version. You only need the MATLAB toolbox (``.mltbx``) file, not the source code.
 
 ## Documentation
 
-* [Getting started](user-guide/getting-started) - *Download, installation,
+* [Getting started](/user-guide/getting-started) - *Download, installation,
   and basic tasks*
-* [Contents](user-guide/contents) - *List of all user documentation*
-* [Index](user-guide/index) - *List of all functions, classes, and terminology*
+* [Contents](/user-guide/contents) - *List of all user documentation*
+* [Index](/user-guide/index) - *List of all functions, classes, and terminology*
 
 ## Bug report and Feature Requests
 
